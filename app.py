@@ -15,11 +15,7 @@ class MainWindow(Gtk.Window):
     def __init__(self):
 
         super().__init__(title="Blue Light")
-
-        self.level = 1.0
-        
         self.set_border_width(15)
-
         self.connect("destroy", Gtk.main_quit)
 
         hbox = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=20)
