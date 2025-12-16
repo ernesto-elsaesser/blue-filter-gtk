@@ -7,7 +7,7 @@ gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 
 
-LEVELS = [0.1, 0.25, 0.5, 1.0]
+LEVELS = [0.2, 0.4, 0.6, 0.8, 1.0]
 
 
 class MainWindow(Gtk.Window):
